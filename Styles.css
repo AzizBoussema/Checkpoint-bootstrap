@@ -1,0 +1,48 @@
+@font-face {
+    font-family: "EBGaramond";
+    src: url("font/EBGaramond-VariableFont_wght.ttf") format("truetype");
+}
+
+.barreNav{
+    background: linear-gradient(100deg, black, white);
+    max-height: 80px ;
+}
+
+.imgcarouss{
+    height: 70vh;
+    object-fit:cover;
+}
+
+.carte{
+    box-shadow: 0 8px 8px rgba(128, 128, 128, 0.374);
+    width: 50%;
+    margin: 10px auto;
+}
+.carte:hover{
+    transform: translateY(-5px);
+}
+
+.detailplat{
+    justify-content: center;
+}
+
+.logo-nav{
+    max-width: 120px;
+    height: auto;
+}
+
+.mon-footer .card{
+background: linear-gradient(100deg, rgba(255, 217, 0, 0.918), rgba(128, 128, 128, 0.293));
+}
+
+@media (max-width: 576px) {
+    .logo-nav {
+        max-width: 70px;
+    }
+}
+
+@media (max-width: 576px) {
+    * {
+        font-size: 0.8rem;
+    }
+}
